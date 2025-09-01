@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0.1">
+
+  <!-- Greetings -->
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Hello Anjali! How can I help you?</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template>Hi there!</template>
+  </category>
+
+  <!-- Identity -->
+  <category>
+    <pattern>WHO ARE YOU</pattern>
+    <template>I am Jarvis, your personal assistant.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR NAME</pattern>
+    <template>My name is Jarvis.</template>
+  </category>
+
+  <!-- Open commands (generic) -->
+  <category>
+    <pattern>OPEN *</pattern>
+    <template>CMD_OPEN <star/></template>
+  </category>
+
+  <!-- Exit -->
+  <category>
+    <pattern>BYE</pattern>
+    <template>Goodbye! Talk to you later.</template>
+  </category>
+
+  <category>
+    <pattern>EXIT</pattern>
+    <template>Goodbye! Shutting down.</template>
+  </category>
+
+  <!-- Fallback -->
+  <category>
+    <pattern>*</pattern>
+    <template>I'm not sure I understood. You can say things like "open youtube" or "open notepad".</template>
+  </category>
+
+</aiml>
